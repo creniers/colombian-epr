@@ -1,0 +1,11 @@
+.slidev-layout { background:#f5f8fa; color:#14232f; padding:2.6rem 3rem; }
+.slidev-layout::before { content:""; position:absolute; top:0; left:0; right:0; height:12px;
+  background:linear-gradient(90deg,#fcd116 50%,#003893 50% 75%,#ce1126 75%); }
+.slidev-layout h1 { color:#003893; font-weight:800; margin-bottom:1.2rem; }
+.slidev-layout h3 { color:#003893; font-weight:700; margin-bottom:.4rem; }
+.slidev-layout ul { font-size:.9rem; }
+.grid { gap:1rem; }
+.box { border-top:4px solid #fcd116; padding-top:.7rem; }
+.big { font-size:2.4rem; font-weight:800; color:#003893; line-height:1.2; }
+.small { font-size:.8rem; opacity:.75; }
+.bar { height:12px; background:#003893; border-radius:2px; }
